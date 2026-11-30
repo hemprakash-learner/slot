@@ -1,5 +1,6 @@
-# Ex03 Time Table
-## Date:
+# Ex03:Time Table
+##Date:30/11/2026
+##REG NO:26016351
 
 ## AIM
 To write a html webpage page to display your slot timetable.
