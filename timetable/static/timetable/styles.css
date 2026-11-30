@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #111; font-family: "Times New Roman", serif; }
+.page { width: min(760px, calc(100% - 32px)); margin: 10px auto 20px; }
+h2 { text-align: center; font-size: 22px; margin: 10px 0 6px; }
+.table-wrap { width: 100%; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+.timetable { min-width: 600px; table-layout: fixed; border: 5px ridge #aaa; background: #10c5d4; color: #062d39; text-align: center; font-size: 21px; }
+.timetable th, .timetable td { height: 43px; border: 2px solid #08aabc; padding: 3px 5px; }
+.timetable th { background: #ffdf00; color: #171717; }
+.timetable th:first-child { width: 17%; }
+.timetable td.free { font-weight: 500; }
+.subjects-wrap { margin-top: 24px; }
+.subjects { min-width: 600px; table-layout: fixed; border: 4px ridge #bbb; font-size: 20px; }
+.subjects th, .subjects td { border: 1px solid #c7c7c7; padding: 5px 6px; height: 39px; }
+.subjects th { text-align: center; }
+.subjects th:first-child, .subjects td:first-child { width: 10%; text-align: center; }
+.subjects th:nth-child(2), .subjects td:nth-child(2) { width: 19%; text-align: center; }
+.subject-name { text-align: left; }
+@media (max-width: 620px) {
+  .page { width: calc(100% - 20px); margin-top: 8px; }
+  h2 { font-size: 18px; }
+  .timetable { font-size: 17px; }
+  .subjects { font-size: 16px; }
+  .subjects th, .subjects td { padding: 4px; height: 36px; }
+}
+@media print { .page { width: 100%; margin: 0; } .table-wrap { overflow: visible; } }
