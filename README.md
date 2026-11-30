@@ -37,7 +37,10 @@ Execute the program using runserver command.
 </head>
 <body>
     <main class="page">
-        <h2>SLOT TIME TABLE - HEMPRAKASH.S (26016351)</h2>
+        <header class="site-header">
+            <img class="college-logo" src="{% static 'timetable/logo.png' %}" alt="Saveetha Autonomous Engineering College">
+            <h2>SLOT TIME TABLE - HEMPRAKASH.S (26016351)</h2>
+        </header>
         <div class="table-wrap">
             <table class="timetable">
                 <tr>

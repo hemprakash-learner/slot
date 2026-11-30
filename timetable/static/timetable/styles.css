@@ -1,6 +1,8 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: #fff; color: #111; font-family: "Times New Roman", serif; }
 .page { width: min(760px, calc(100% - 32px)); margin: 10px auto 20px; }
+.site-header { text-align: center; margin: 10px auto 6px; }
+.college-logo { display: block; width: 100%; height: auto; margin: 0 auto 8px; object-fit: contain; }
 h2 { text-align: center; font-size: 22px; margin: 10px 0 6px; }
 .table-wrap { width: 100%; overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; }
