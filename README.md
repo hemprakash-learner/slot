@@ -1,4 +1,4 @@
-# Ex03:Time Table
+# Ex04:Time Table
 ## Date:30/11/2026
 ## REG NO:26016351
 
